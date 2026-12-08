@@ -16,7 +16,7 @@
 
 <div align="center">
 
-[![Streak](https://streak-stats.demolab.com?user=skykiller099&hide_border=true&background=060810&ring=4D9EFF&fire=7ec8ff&currStreakLabel=4D9EFF&sideLabels=8ba3cc&dates=4a5568&theme=dark&date_format=j%20M%5B%20Y%5D)](https://github.com/skykiller099)
+[![Streak](https://streak-stats.demolab.com?user=skykiller099&hide_border=true&background=060810&ring=4D9EFF&fire=7ec8ff&currStreakLabel=4D9EFF&sideLabels=8ba3cc&dates=4a5568&theme=dark&date_format=j%20M%5B%20Y%5D)](https://github.com/theoamores)
 
 <br/>
 
